@@ -1,0 +1,12 @@
+﻿  Hydroxyzine-GDIOnly.cpp
+Hydroxyzine-GDIOnly.cpp(146): warning C4552: '<': operator has no effect; expected operator with side-effect
+Hydroxyzine-GDIOnly.cpp(156): warning C4552: '<': operator has no effect; expected operator with side-effect
+Hydroxyzine-GDIOnly.cpp(161): warning C4552: '<': operator has no effect; expected operator with side-effect
+Hydroxyzine-GDIOnly.cpp(227): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+Hydroxyzine-GDIOnly.cpp(381): warning C4293: '>>': shift count negative or too big, undefined behavior
+Hydroxyzine-GDIOnly.cpp(625): warning C4244: 'argument': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  Generating code
+  All 57 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  Hydroxyzine-GDIOnly.vcxproj -> D:\Solutions\Hydroxyzine-GDIOnly\Release\Hydroxyzine-GDIOnly.exe
+  Hydroxyzine-GDIOnly.vcxproj -> D:\Solutions\Hydroxyzine-GDIOnly\Release\Hydroxyzine-GDIOnly.pdb (Full PDB)
